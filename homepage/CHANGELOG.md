@@ -1,3 +1,8 @@
+## [2.11.0-0] - 2026-12-25
+- Bumped Homepage version to : 2.11.0
+   - Homepage changelog: https://github.com/gethomepage/homepage/releases/tag/v2.11.0
+- Bumped HA addon version to : 2.11.0-0
+
 ## [2.10.0-0] - 2026-12-14
 - Bumped Homepage version to : 2.10.0
    - Homepage changelog 2.10.0: https://github.com/gethomepage/homepage/releases/tag/v2.10.0
