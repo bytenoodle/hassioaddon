@@ -1,5 +1,5 @@
 ARG BUILD_FROM
-FROM ghcr.io/rdiger-36/haspelsync:1.4.2
+FROM ghcr.io/rdiger-36/haspelsync:1.4.3
 
 # Allow startup permission management
 USER root
