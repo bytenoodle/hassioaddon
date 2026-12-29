@@ -1,7 +1,7 @@
 #!/bin/sh
 # ------------------------------------------
 # Run script for HaspelSync
-# Persistent storage for HaspelSync 1.4.1+
+# Persistent storage for HaspelSync
 # ------------------------------------------
 
 BASE_DIR="/config"
