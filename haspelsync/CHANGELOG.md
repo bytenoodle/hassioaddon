@@ -1,3 +1,8 @@
+## [1.4.3-0] - 2026-12-29
+- Bumped HaspelSync version to 1.4.3
+  - HaspelSync changelog: https://github.com/Rdiger-36/HaspelSync/releases/tag/v1.4.3
+- Bumped HA addon version to : 1.4.3-0
+
 ## [1.4.2-1] - 2026-11-27
 - Bumped HaspelSync version to 1.4.2
   - HaspelSync changelog: https://github.com/Rdiger-36/HaspelSync/releases/tag/v1.4.2
